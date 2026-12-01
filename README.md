@@ -118,6 +118,7 @@ Algumas IDEs instaláveis, bem como alternativas online e ferramentas que me aju
 ### Design, organização e mídia
 
 - [Figma](https://www.figma.com/) — design de interfaces e protótipos.
+- [Kite](https://kite.new/) — design de interfaces em canvas compartilhado com agentes de IA (Claude, Cursor) via MCP; plano gratuito.
 - [Trello](https://trello.com/) — organização de tarefas em quadros kanban.
 - [Notion](https://www.notion.so/) — anotações e organização de projetos.
 - [Inkscape](https://inkscape.org/pt-br/) — editor de imagens vetoriais.
